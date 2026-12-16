@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="260" viewBox="0 0 1120 260" role="img" aria-label="ScanOBD">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fbfcff"/><stop offset="1" stop-color="#eef2ff"/></linearGradient><clipPath id="c"><rect width="1120" height="260" rx="23"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1120" height="260" fill="url(#bg)"/>
+<circle cx="1005" cy="114" r="144" fill="#c77c42" opacity=".12"/>
+<g transform="translate(972 131) rotate(-24)"><rect x="-89" y="-89" width="178" height="178" rx="53" fill="#c77c42" opacity=".85"/><rect x="-40" y="-40" width="80" height="80" rx="24" fill="#f4f7ff"/></g>
+<circle cx="844" cy="204" r="23" fill="#f6cbb4"/><circle cx="1090" cy="40" r="13" fill="#9edbcb"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="53" y="58" font-size="16" letter-spacing="3" font-weight="600" fill="#64728c">SERGEI USTENKO / PROJECTS</text>
+<text x="50" y="138" font-size="65" letter-spacing="-2" font-weight="700" fill="#202641">ScanOBD</text><text x="54" y="190" font-size="23" fill="#515e7a">Vehicle diagnostics • CAN data • Offline decoding</text></g></g>
+<rect x=".5" y=".5" width="1119" height="259" rx="22.5" fill="none" stroke="#dce3f0"/></svg>
