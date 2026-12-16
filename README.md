@@ -10,6 +10,30 @@ ScanOBD explores local automotive diagnostics: communication with diagnostic ada
 
 The full project includes a React interface, a Python/FastAPI backend, physical and simulated adapter backends, capture/replay workflows and safety controls. This repository shares only an offline decoding subset.
 
+## Application screenshots
+
+Captured from the actual local application using its built-in virtual vehicle and a fresh isolated data directory. All vehicle readings and the VIN shown are simulation fixtures, not customer data. The public code subset below does not include the full UI.
+
+### Diagnostic overview
+
+![ScanOBD overview](screenshots/02-overview.png)
+
+### Trouble codes and module coverage
+
+![Trouble codes](screenshots/03-trouble-codes.png)
+
+![Control modules](screenshots/04-all-systems.png)
+
+### Live sensor values
+
+![Live data](screenshots/05-live-data.png)
+
+### Additional views
+
+| Virtual adapter setup | Inspection reports | CAN monitor |
+| --- | --- | --- |
+| [![Adapter setup](screenshots/01-virtual-adapter.png)](screenshots/01-virtual-adapter.png) | [![Reports](screenshots/06-reports.png)](screenshots/06-reports.png) | [![CAN monitor](screenshots/07-can-monitor.png)](screenshots/07-can-monitor.png) |
+
 ## Architecture
 
 ```mermaid
